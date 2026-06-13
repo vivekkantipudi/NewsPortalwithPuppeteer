@@ -1,0 +1,20 @@
+{
+  "name": "news-portal-with-puppeteer",
+  "version": "1.0.0",
+  "description": "A high-performance multi-page news portal with automated Puppeteer/Lighthouse performance testing",
+  "type": "module",
+  "scripts": {
+    "dev": "node node_modules/vite/bin/vite.js",
+    "build": "node node_modules/vite/bin/vite.js build",
+    "preview": "node node_modules/vite/bin/vite.js preview --port 3000",
+    "start": "npm run build && npm run preview",
+    "test:performance": "node tests/performance/lighthouse-articles.test.js && node tests/performance/lighthouse-detail.test.js"
+  },
+  "keywords": ["news", "portal", "performance", "puppeteer", "lighthouse"],
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "puppeteer": "^23.0.0",
+    "lighthouse": "^12.0.0"
+  }
+}
